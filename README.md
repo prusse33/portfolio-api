@@ -73,4 +73,4 @@ Request body:
 ![Unknown route (404)](screenshots/11-no-route.png)
 
 ## Summary
-Write 2-3 sentences: what you did, what was difficult, what you learned.
+In this assignment I built a REST API for managing portfolio profiles with Express.js, using the MVC pattern and modular routing. I tested all CRUD operations and error cases in Postman. I learned how middleware validates requests and how centralized error handling returns proper status codes.
